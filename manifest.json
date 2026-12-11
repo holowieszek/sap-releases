@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "notes": {
-      "pl": "Aktualizacja aplikacji na miejscu i pytanie przed powrotem do poprzedniego firmware (wydanie testowe).",
-      "en": "In-place app update and a question before going back to the previous firmware (test release)."
+      "pl": "Wydanie testowe: ta sama funkcja co 0.2.2, do próby aktualizacji na miejscu.",
+      "en": "Test release: same function as 0.2.2, to try the in-place update."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.2/sap-desktop-0.2.2-linux-x86_64.tar.gz",
-        "size": 6106701,
-        "sha256": "72bccbc62e380a6104b7febb19325efde913450d171ef5de06c2c868da8cf7a1"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.3/sap-desktop-0.2.3-linux-x86_64.tar.gz",
+        "size": 6106887,
+        "sha256": "79db759515ca7510d8fa5f848e61da0f4edaf54e19ad3ad79b3a8f18a8aca45e"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.2/sap-desktop-0.2.2-windows-x86_64.zip",
-        "size": 5461713,
-        "sha256": "a76c3d3cdeda99d9c4177e84cf8d3afd6c9216c954d7b5a99ece75c6278dfe92"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.3/sap-desktop-0.2.3-windows-x86_64.zip",
+        "size": 5462032,
+        "sha256": "34f2be976fcfed6269d0c45c27976ad7db1affc7013f6e821981c38479c152e0"
       }
     }
   },
