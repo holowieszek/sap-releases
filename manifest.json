@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "notes": {
-      "pl": "Aktualizacje firmware i aplikacji (wydanie testowe).",
-      "en": "Firmware and app updates (test release)."
+      "pl": "Wydanie testowe: ta sama funkcja co 0.2.0, do próby aktualizacji aplikacji.",
+      "en": "Test release: same function as 0.2.0, to try the app update."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.0/sap-desktop-0.2.0-linux-x86_64.tar.gz",
-        "size": 5945500,
-        "sha256": "d849f13819feda28345963c7a16856ab95a1b50f83f342aae2a27fcababed5fd"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.1/sap-desktop-0.2.1-linux-x86_64.tar.gz",
+        "size": 5945421,
+        "sha256": "80ba8add324fa7bba7cd7aef62727f617bcd9c2b4e63e25073c52450bdb1151b"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.0/sap-desktop-0.2.0-windows-x86_64.zip",
-        "size": 5315526,
-        "sha256": "dd6ed93dffa3deaf853a5813d67760857ffc5e79f473a2c5f1559173591051c4"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.1/sap-desktop-0.2.1-windows-x86_64.zip",
+        "size": 5315412,
+        "sha256": "e1b2e8b3689402875b97de2734bf2fd1e53cf865996c496ba1c68440d5cde8be"
       }
     }
   },
