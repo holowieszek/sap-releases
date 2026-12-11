@@ -1,6 +1,24 @@
 {
   "format": 1,
-  "app": null,
+  "app": {
+    "version": "0.2.0",
+    "notes": {
+      "pl": "Aktualizacje firmware i aplikacji (wydanie testowe).",
+      "en": "Firmware and app updates (test release)."
+    },
+    "files": {
+      "linux-x86_64": {
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.0/sap-desktop-0.2.0-linux-x86_64.tar.gz",
+        "size": 5945500,
+        "sha256": "d849f13819feda28345963c7a16856ab95a1b50f83f342aae2a27fcababed5fd"
+      },
+      "windows-x86_64": {
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.0/sap-desktop-0.2.0-windows-x86_64.zip",
+        "size": 5315526,
+        "sha256": "dd6ed93dffa3deaf853a5813d67760857ffc5e79f473a2c5f1559173591051c4"
+      }
+    }
+  },
   "firmware": [
     {
       "board": "sap_revc",
