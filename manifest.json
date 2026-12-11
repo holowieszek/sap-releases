@@ -1,5 +1,19 @@
 {
   "format": 1,
   "app": null,
-  "firmware": []
+  "firmware": [
+    {
+      "board": "sap_revc",
+      "version": "0.7.0-revc",
+      "notes": {
+        "pl": "Pierwsza wersja z aktualizacją z aplikacji (wydanie testowe).",
+        "en": "First version with updates from the app (test release)."
+      },
+      "file": {
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.7.0-revc/sap_revc-0.7.0-revc.bin",
+        "size": 379600,
+        "sha256": "4e495bcb6cf9bae7f7960a396303a9d31764fb42f2c83d05401604459fb4d761"
+      }
+    }
+  ]
 }
