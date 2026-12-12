@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "notes": {
-      "pl": "AppImage na Linuksa (z WebKitGTK w środku) i jeden plik .exe na Windows (wydanie testowe).",
-      "en": "AppImage for Linux (WebKitGTK inside) and a single .exe for Windows (test release)."
+      "pl": "Wydanie testowe: ta sama funkcja co 0.2.4, do próby aktualizacji AppImage i .exe na miejscu.",
+      "en": "Test release: same function as 0.2.4, to try the in-place update of the AppImage and the exe."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.4/SAP-Desktop-x86_64.AppImage",
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.5/SAP-Desktop-x86_64.AppImage",
         "size": 86243832,
-        "sha256": "79a55ae99b01cec01c2b84055601bc184c750a4dec9b76de687179f22125ffc6"
+        "sha256": "8df3990502243d866260d833d0deff0f78cfbfae9b19cb7a334ea12cd84c4cf3"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.4/SAP-Desktop.exe",
-        "size": 13096448,
-        "sha256": "fa8988f8cf375ac93ccb3a1a5b6fb5fc2894738c9f43900c91502dcec29bd546"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.5/SAP-Desktop.exe",
+        "size": 13095424,
+        "sha256": "edaa7ea49169dfa2e484215bd51c58c6f385ecf0fa4299ee9000d3e33ede0d9c"
       }
     }
   },
