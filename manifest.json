@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.2.7",
+    "version": "0.3.1",
     "notes": {
-      "pl": "Wydanie testowe: ta sama funkcja co 0.2.6, do próby aktualizacji na miejscu.",
-      "en": "Test release: same function as 0.2.6, to try the in-place update."
+      "pl": "Naprawiona aktualizacja aplikacji: na Windowsie instalacja kończyła się odmową dostępu, a wolne pobieranie przerywał limit 60 s. Do tego telemetria i poprawione kolory diody.",
+      "en": "Fixed the app update: on Windows the install failed with access denied, and slow downloads were cut off after 60 s. Also telemetry and corrected LED colours."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.7/SAP-Desktop-x86_64.AppImage",
-        "size": 86243832,
-        "sha256": "13414153ee86d5696ceaacb0ad4e4d18bb65cbd8a0176efb32977bb9deb9da9e"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.3.1/SAP-Desktop-x86_64.AppImage",
+        "size": 86403576,
+        "sha256": "e1ef110493967ce7957f5ab6a7a41cb0119e204c1aed13baecc183ad1ced4e8b"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.2.7/SAP-Desktop.exe",
-        "size": 13101056,
-        "sha256": "a63d2e5e3d41777c7e8232df1f32326b898a05d50d239fede6b885040e012d7f"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.3.1/SAP-Desktop.exe",
+        "size": 13490176,
+        "sha256": "0d3f5287b93529fc200beb6577d8fbe8c229ac07239dc82f7f7cc344ee42559a"
       }
     }
   },
