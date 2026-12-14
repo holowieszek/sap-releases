@@ -22,15 +22,15 @@
   "firmware": [
     {
       "board": "sap_revc",
-      "version": "0.7.1-revc",
+      "version": "0.8.0-revc",
       "notes": {
-        "pl": "Wydanie testowe: ta sama funkcja co 0.7.0, do próby aktualizacji z aplikacji.",
-        "en": "Test release: same function as 0.7.0, to try the update from the app."
+        "pl": "Klucz urządzenia do statystyk użycia (telemetria w aplikacji 0.3), dokładniejsze kolory diody ścieżek i ostrzeżenie o przesterowaniu miga tylko przy utworze, którego dotyczy.",
+        "en": "Device key for usage statistics (telemetry in app 0.3), more accurate track LED colours, and the clipping warning blinks only on the track it concerns."
       },
       "file": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.7.1-revc/sap_revc-0.7.1-revc.bin",
-        "size": 379600,
-        "sha256": "2ceb6b65fa6e4d1c0a181ede5d35c37d60862c8a3bfb2329b01114d52c8131ac"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.8.0-revc/sap_revc-0.8.0-revc.bin",
+        "size": 402688,
+        "sha256": "524ce09e6250ee81247142e23ea178fd0f0859d839344757bed912f270581026"
       },
       "min_app": "0.2.0"
     }
