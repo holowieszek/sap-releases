@@ -22,15 +22,15 @@
   "firmware": [
     {
       "board": "sap_revc",
-      "version": "0.8.0-revc",
+      "version": "0.9.0-revc",
       "notes": {
-        "pl": "Klucz urządzenia do statystyk użycia (telemetria w aplikacji 0.3), dokładniejsze kolory diody ścieżek i ostrzeżenie o przesterowaniu miga tylko przy utworze, którego dotyczy.",
-        "en": "Device key for usage statistics (telemetry in app 0.3), more accurate track LED colours, and the clipping warning blinks only on the track it concerns."
+        "pl": "Diagnostyka urządzenia: przyczyna ostatniego restartu, licznik uruchomień, dziennik zdarzeń i zapis awarii, które aplikacja 0.4 może odczytać i wysłać. Stabilniejsza praca dziennika zdarzeń.",
+        "en": "Device diagnostics: reason of the last restart, boot count, event log and crash record, which app 0.4 can read and send. More robust event log."
       },
       "file": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.8.0-revc/sap_revc-0.8.0-revc.bin",
-        "size": 402688,
-        "sha256": "524ce09e6250ee81247142e23ea178fd0f0859d839344757bed912f270581026"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.9.0-revc/sap_revc-0.9.0-revc.bin",
+        "size": 452736,
+        "sha256": "9726fa3d1952aed8f87b0ae821284fed7c1f01a8853f9e4eaaa1e9cdb257c2d9"
       },
       "min_app": "0.2.0"
     }
