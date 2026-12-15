@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "notes": {
-      "pl": "Naprawiona aktualizacja aplikacji: na Windowsie instalacja kończyła się odmową dostępu, a wolne pobieranie przerywał limit 60 s. Do tego telemetria i poprawione kolory diody.",
-      "en": "Fixed the app update: on Windows the install failed with access denied, and slow downloads were cut off after 60 s. Also telemetry and corrected LED colours."
+      "pl": "Szybsze ponowne łączenie z urządzeniem (około 1 s zamiast kilku sekund); przyciski i status nie czekają już na wczytywanie przebiegów. Pliki wybrane naraz trafiają na setlistę w wybranej kolejności. Diagnostyka urządzenia i aplikacji.",
+      "en": "Faster reconnect to the unit (about 1 s instead of several seconds); the buttons and the status no longer wait for waveforms to load. Files chosen together go to the setlist in the chosen order. Device and app diagnostics."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.3.1/SAP-Desktop-x86_64.AppImage",
-        "size": 86403576,
-        "sha256": "e1ef110493967ce7957f5ab6a7a41cb0119e204c1aed13baecc183ad1ced4e8b"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.0/SAP-Desktop-x86_64.AppImage",
+        "size": 86837752,
+        "sha256": "0765f89db1ce6c50346c7a9ffa383e449a43191b9b93fa9ef6f4db780928f646"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.3.1/SAP-Desktop.exe",
-        "size": 13490176,
-        "sha256": "0d3f5287b93529fc200beb6577d8fbe8c229ac07239dc82f7f7cc344ee42559a"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.0/SAP-Desktop.exe",
+        "size": 14654464,
+        "sha256": "d3163c2a44f24d4acfd6cb2ba48da8751d0bac1368a4b6196a7a9ebb09a808ad"
       }
     }
   },
