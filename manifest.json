@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.4.2",
+    "version": "0.4.3",
     "notes": {
-      "pl": "Po aktualizacji firmware aplikacja sama łączy się ponownie z urządzeniem, bez przepinania kabla.",
-      "en": "After a firmware update the app connects to the unit again by itself, without replugging the cable."
+      "pl": "Autor i odnośnik do strony produktu na dole Ustawień globalnych.",
+      "en": "Author credit and a link to the product page at the bottom of Global settings."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.2/SAP-Desktop-x86_64.AppImage",
-        "size": 86567416,
-        "sha256": "e4e17b4d6ca1424ed9c74e0d0a557c46b932b6f15cf009624e3a2a5e6199cb31"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.3/SAP-Desktop-x86_64.AppImage",
+        "size": 86563320,
+        "sha256": "18d4e1dbbb6eb29c9e7a9e06c0f9d512e842e102b353df500c84fd210ba6adaa"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.2/SAP-Desktop.exe",
-        "size": 14046720,
-        "sha256": "cc1ab601c059cf34a90ea9cad6628f55df4fc9ce96b2918d0536d51398b83cec"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.3/SAP-Desktop.exe",
+        "size": 14053376,
+        "sha256": "a8e2f498f7f91ccc86a20993c29bf83d031253c83d4453fa5844129d67b1f7d2"
       }
     }
   },
