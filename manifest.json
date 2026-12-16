@@ -1,21 +1,21 @@
 {
   "format": 1,
   "app": {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "notes": {
-      "pl": "Szybsze ponowne łączenie z urządzeniem (około 1 s zamiast kilku sekund); przyciski i status nie czekają już na wczytywanie przebiegów. Pliki wybrane naraz trafiają na setlistę w wybranej kolejności. Diagnostyka urządzenia i aplikacji.",
-      "en": "Faster reconnect to the unit (about 1 s instead of several seconds); the buttons and the status no longer wait for waveforms to load. Files chosen together go to the setlist in the chosen order. Device and app diagnostics."
+      "pl": "Aplikacja wysyła statystyki (za Twoją zgodą) do produkcyjnego serwera. Z dziennika urządzenia usuwane są nazwy plików utworów, zanim cokolwiek trafi do diagnostyki.",
+      "en": "The app sends statistics (with your consent) to the production server. Track file names are removed from the unit's log before anything reaches the diagnostics."
     },
     "files": {
       "linux-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.0/SAP-Desktop-x86_64.AppImage",
-        "size": 86837752,
-        "sha256": "0765f89db1ce6c50346c7a9ffa383e449a43191b9b93fa9ef6f4db780928f646"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.1/SAP-Desktop-x86_64.AppImage",
+        "size": 86559224,
+        "sha256": "b7746e49dbff133e2938f3966ec3bbb9a4c55ced544469bd166f4db8fd380200"
       },
       "windows-x86_64": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.0/SAP-Desktop.exe",
-        "size": 14654464,
-        "sha256": "d3163c2a44f24d4acfd6cb2ba48da8751d0bac1368a4b6196a7a9ebb09a808ad"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/app-0.4.1/SAP-Desktop.exe",
+        "size": 14044672,
+        "sha256": "fd91bab996a45ba92c9b1f0f6a6f0af3df71d605f9b8da978016b59d479c4c90"
       }
     }
   },
