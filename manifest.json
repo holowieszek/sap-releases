@@ -22,15 +22,15 @@
   "firmware": [
     {
       "board": "sap_revc",
-      "version": "0.9.0-revc",
+      "version": "0.9.1-revc",
       "notes": {
-        "pl": "Diagnostyka urządzenia: przyczyna ostatniego restartu, licznik uruchomień, dziennik zdarzeń i zapis awarii, które aplikacja 0.4 może odczytać i wysłać. Stabilniejsza praca dziennika zdarzeń.",
-        "en": "Device diagnostics: reason of the last restart, boot count, event log and crash record, which app 0.4 can read and send. More robust event log."
+        "pl": "Dziennik zdarzeń urządzenia nie zawiera już nazw plików utworów (tylko ich numery), więc nie trafiają one do diagnostyki.",
+        "en": "The unit's event log no longer contains track file names (only their numbers), so they never reach the diagnostics."
       },
       "file": {
-        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.9.0-revc/sap_revc-0.9.0-revc.bin",
-        "size": 452736,
-        "sha256": "9726fa3d1952aed8f87b0ae821284fed7c1f01a8853f9e4eaaa1e9cdb257c2d9"
+        "url": "https://github.com/holowieszek/sap-releases/releases/download/fw-0.9.1-revc/sap_revc-0.9.1-revc.bin",
+        "size": 452912,
+        "sha256": "67337eb4c954eeeed7bc2a724d7f43dfef18db1597e909a296ed9db6d79d83d2"
       },
       "min_app": "0.2.0"
     }
